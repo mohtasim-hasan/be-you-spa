@@ -33,7 +33,7 @@
   <header class="site-header" data-nav>
     <nav class="nav-shell" aria-label="Main navigation">
       <a class="brand" href="index.html" aria-label="Be You Spa home">
-        <img src="../image/logo.png" alt="Be You Spa" class="brand-logo">
+        <img src="https://beyou-spa.com/wp-content/uploads/2024/03/Be-You-Spa.png" alt="Be You Spa" class="brand-logo">
       </a>
 
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
