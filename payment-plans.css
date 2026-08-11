@@ -1,0 +1,138 @@
+.payment-hero {
+  padding: 180px 24px 110px;
+  background:
+    linear-gradient(110deg, rgba(30, 43, 36, 0.96), rgba(30, 43, 36, 0.66)),
+    url("https://beyou-spa.com/wp-content/uploads/2024/03/Depositphotos_66613255_XL.webp") center/cover;
+  color: var(--pearl);
+  text-align: center;
+}
+
+.payment-hero > div,
+.payment-layout,
+.steps-grid {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+.payment-hero h1 {
+  margin-bottom: 18px;
+  font-size: 4.8rem;
+}
+
+.payment-hero p:not(.eyebrow) {
+  max-width: 700px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.page-section {
+  padding: 92px 24px;
+}
+
+.payment-layout {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.payment-copy,
+.calculator-shell,
+.steps-grid article {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--pearl);
+  box-shadow: var(--shadow-soft);
+}
+
+.payment-copy,
+.calculator-shell {
+  padding: 34px;
+}
+
+.payment-copy h2,
+.steps-grid h3 {
+  color: var(--pine);
+}
+
+.payment-copy p {
+  color: rgba(21, 32, 26, 0.7);
+}
+
+.calculator-shell {
+  display: grid;
+  align-content: center;
+  gap: 18px;
+  background: var(--pine);
+  color: var(--pearl);
+}
+
+.calculator-shell > span {
+  color: var(--gold);
+  font-size: 0.76rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.calculator-shell strong {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  line-height: 1;
+}
+
+.calc-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.how-it-works {
+  background: var(--stone);
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.steps-grid article {
+  padding: 26px;
+}
+
+.steps-grid span {
+  color: var(--gold);
+  font-weight: 900;
+}
+
+.steps-grid p {
+  color: rgba(21, 32, 26, 0.68);
+}
+
+@media (max-width: 860px) {
+  .payment-layout,
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .payment-hero {
+    padding: 140px 18px 78px;
+  }
+
+  .payment-hero h1 {
+    font-size: 3rem;
+  }
+
+  .page-section {
+    padding: 72px 18px;
+  }
+
+  .payment-copy,
+  .calculator-shell {
+    padding: 24px;
+  }
+}

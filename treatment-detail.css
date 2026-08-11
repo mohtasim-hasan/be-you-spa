@@ -1,0 +1,191 @@
+.site-menu a[aria-current="page"] {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--pearl);
+}
+
+.detail-hero {
+  min-height: 760px;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 40px;
+  align-items: center;
+  padding: 150px 24px 80px;
+  background: var(--bone);
+}
+
+.detail-hero-copy,
+.detail-layout {
+  max-width: 1220px;
+}
+
+.detail-hero-copy {
+  justify-self: end;
+  width: 100%;
+  max-width: 560px;
+}
+
+.detail-hero h1 {
+  color: var(--pine);
+  font-size: 5rem;
+}
+
+.detail-hero p:not(.eyebrow) {
+  color: rgba(21, 32, 26, 0.7);
+}
+
+.detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.detail-hero-image {
+  min-height: 560px;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 8px 0 0 8px;
+  box-shadow: var(--shadow);
+}
+
+.detail-hero-image img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.page-section {
+  padding: 90px 24px;
+}
+
+.detail-layout {
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 330px 1fr;
+  gap: 42px;
+}
+
+.detail-sidebar {
+  align-self: start;
+  position: sticky;
+  top: 120px;
+}
+
+.quick-card {
+  padding: 24px;
+  border-radius: 8px;
+  background: var(--pine);
+  color: var(--pearl);
+}
+
+.quick-card dl,
+.quick-card dd {
+  margin: 0;
+}
+
+.quick-card div {
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.quick-card div:last-child {
+  border-bottom: 0;
+}
+
+.quick-card dt {
+  color: var(--gold);
+  font-size: 0.76rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.detail-content {
+  display: grid;
+  gap: 42px;
+}
+
+.detail-content h2,
+.benefit-grid h3 {
+  color: var(--pine);
+}
+
+.detail-content p,
+.benefit-grid li {
+  color: rgba(21, 32, 26, 0.7);
+}
+
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.benefit-grid article,
+.aftercare-panel,
+.related-grid a {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--pearl);
+  box-shadow: var(--shadow-soft);
+}
+
+.benefit-grid article,
+.aftercare-panel {
+  padding: 24px;
+}
+
+.benefit-grid ul {
+  padding-left: 18px;
+}
+
+.aftercare-panel {
+  background: var(--stone);
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.related-grid a {
+  padding: 20px;
+  color: var(--pine);
+  font-weight: 900;
+}
+
+@media (max-width: 960px) {
+  .detail-hero,
+  .detail-layout,
+  .benefit-grid,
+  .related-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-hero-copy {
+    justify-self: center;
+  }
+
+  .detail-sidebar {
+    position: static;
+  }
+}
+
+@media (max-width: 680px) {
+  .detail-hero {
+    min-height: auto;
+    padding: 138px 18px 72px;
+  }
+
+  .detail-hero h1 {
+    font-size: 3rem;
+  }
+
+  .detail-hero-image {
+    min-height: 320px;
+    border-radius: 8px;
+  }
+
+  .page-section {
+    padding: 72px 18px;
+  }
+}

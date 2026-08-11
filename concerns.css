@@ -1,0 +1,266 @@
+/* ─── Current-page highlight (inherited from old) ─── */
+.site-menu a[aria-current="page"] {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--pearl);
+}
+
+/* ─── Hero ─── */
+.concerns-hero {
+  padding: 180px 24px 110px;
+  background:
+    linear-gradient(110deg, rgba(30, 43, 36, 0.95), rgba(30, 43, 36, 0.62)),
+    url("https://beyou-spa.com/wp-content/uploads/2024/03/Depositphotos_420280582_XL.webp") center/cover;
+  color: var(--pearl);
+  text-align: center;
+}
+
+.concerns-hero > div,
+.note-panel {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+.concerns-hero h1 {
+  margin-bottom: 18px;
+  font-size: 4.8rem;
+}
+
+.concerns-hero p:not(.eyebrow) {
+  max-width: 680px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+/* ─── Generic section spacing ─── */
+.page-section {
+  padding: 92px 24px;
+}
+
+/* ─── Concern-list section ─── */
+.concerns-list-section {
+  background: var(--bone);
+}
+
+/* ─── Two-column concern row ─── */
+.concern-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  gap: 0;
+  max-width: 1220px;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--pearl);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-soft);
+  transition: box-shadow 380ms ease, transform 380ms ease;
+}
+
+.concern-row + .concern-row {
+  margin-top: 28px;
+}
+
+.concern-row:hover {
+  box-shadow: var(--shadow);
+  transform: translateY(-3px);
+}
+
+/* ─── Info pane ─── */
+.concern-info {
+  padding: 48px 52px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.concern-tag {
+  display: inline-block;
+  color: var(--gold);
+  font-size: 0.76rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 12px;
+}
+
+.concern-info h2 {
+  margin: 0 0 14px;
+  color: var(--pine);
+  font-size: 2.2rem;
+  line-height: 1.1;
+}
+
+.concern-info > p {
+  margin: 0 0 24px;
+  color: rgba(21, 32, 26, 0.68);
+  font-size: 1.02rem;
+  line-height: 1.65;
+}
+
+/* ─── "Recommended Treatments:" label ─── */
+.concern-label {
+  margin: 0 0 10px !important;
+  color: var(--pine) !important;
+  font-size: 0.82rem !important;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ─── Treatment pills ─── */
+.concern-treatments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.concern-treatments a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--pine);
+  font-size: 0.82rem;
+  font-weight: 900;
+  transition: background 220ms ease, color 220ms ease, transform 220ms ease;
+}
+
+.concern-treatments a:hover {
+  background: var(--pine);
+  color: var(--pearl);
+  transform: translateY(-1px);
+}
+
+/* ─── Book Now CTA ─── */
+.concern-book-btn {
+  align-self: flex-start;
+  margin-top: 22px;
+  width: auto;
+}
+
+/* ─── Visual pane ─── */
+.concern-visual {
+  position: relative;
+  overflow: hidden;
+}
+
+.concern-visual img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 600ms ease;
+}
+
+.concern-row:hover .concern-visual img {
+  transform: scale(1.04);
+}
+
+/* ─── Flipped rows: image left, info right ─── */
+.concern-row--flipped {
+  direction: rtl;
+}
+
+.concern-row--flipped > * {
+  direction: ltr;
+}
+
+/* ─── Decorative accent line on info pane ─── */
+.concern-info::before {
+  content: "";
+  display: block;
+  width: 36px;
+  height: 3px;
+  margin-bottom: 18px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--gold), var(--rose));
+}
+
+/* ─── Note panel (unchanged) ─── */
+.concern-note {
+  background: var(--stone);
+}
+
+.note-panel {
+  padding: 34px;
+  border-radius: 8px;
+  background: var(--pine);
+  color: var(--pearl);
+}
+
+.note-panel h2 {
+  color: var(--pearl);
+}
+
+.note-panel p:not(.eyebrow) {
+  max-width: 760px;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 900px) {
+  .concern-row {
+    grid-template-columns: 1fr;
+  }
+
+  /* On mobile, always show image first, info second */
+  .concern-row,
+  .concern-row--flipped {
+    direction: ltr;
+  }
+
+  .concern-visual {
+    order: -1;
+    min-height: 260px;
+  }
+
+  .concern-info {
+    padding: 32px 28px;
+  }
+
+  .concern-info h2 {
+    font-size: 1.85rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .concerns-hero {
+    padding: 140px 18px 78px;
+  }
+
+  .concerns-hero h1 {
+    font-size: 3rem;
+  }
+
+  .page-section {
+    padding: 60px 16px;
+  }
+
+  .concern-row + .concern-row {
+    margin-top: 20px;
+  }
+
+  .concern-visual {
+    min-height: 220px;
+  }
+
+  .concern-info {
+    padding: 24px 22px;
+  }
+
+  .concern-info h2 {
+    font-size: 1.6rem;
+  }
+
+  .concern-info > p {
+    font-size: 0.94rem;
+  }
+
+  .note-panel {
+    padding: 24px;
+  }
+}

@@ -1,0 +1,77 @@
+.policy-hero {
+  padding: 180px 24px 110px;
+  background:
+    linear-gradient(110deg, rgba(30, 43, 36, 0.96), rgba(30, 43, 36, 0.66)),
+    url("https://beyou-spa.com/wp-content/uploads/2024/03/Depositphotos_183139698_XL.webp") center/cover;
+  color: var(--pearl);
+  text-align: center;
+}
+
+.policy-hero > div,
+.policy-layout {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+.policy-hero h1 {
+  margin-bottom: 18px;
+  font-size: 4.8rem;
+}
+
+.policy-hero p:not(.eyebrow) {
+  max-width: 680px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.page-section {
+  padding: 92px 24px;
+}
+
+.policy-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.policy-layout article {
+  min-height: 230px;
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--pearl);
+  box-shadow: var(--shadow-soft);
+}
+
+.policy-layout span {
+  color: var(--gold);
+  font-weight: 900;
+}
+
+.policy-layout h2 {
+  margin: 12px 0;
+  color: var(--pine);
+  font-size: 2rem;
+}
+
+.policy-layout p {
+  color: rgba(21, 32, 26, 0.7);
+}
+
+@media (max-width: 760px) {
+  .policy-hero {
+    padding: 140px 18px 78px;
+  }
+
+  .policy-hero h1 {
+    font-size: 3rem;
+  }
+
+  .page-section {
+    padding: 72px 18px;
+  }
+
+  .policy-layout {
+    grid-template-columns: 1fr;
+  }
+}

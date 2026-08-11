@@ -1,0 +1,186 @@
+.site-menu a[aria-current="page"] {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--pearl);
+}
+
+.page-hero {
+  padding: 180px 24px 110px;
+  background:
+    linear-gradient(110deg, rgba(30, 43, 36, 0.94), rgba(30, 43, 36, 0.68)),
+    url("https://beyou-spa.com/wp-content/uploads/2024/03/bg_our-scaled-1-e1710454107521.jpg") center/cover;
+  color: var(--pearl);
+}
+
+.page-hero-inner,
+.story-grid,
+.about-pillar-grid,
+.values-panel {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+.page-hero-inner {
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.page-hero h1 {
+  margin-bottom: 22px;
+  font-size: 4.8rem;
+}
+
+.page-hero p:not(.eyebrow) {
+  max-width: 680px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 1.08rem;
+}
+
+.page-section {
+  padding: 96px 24px;
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 58px;
+  align-items: center;
+}
+
+.story-copy h2,
+.values-panel h2 {
+  color: var(--pine);
+  margin-bottom: 18px;
+}
+
+.story-copy p:not(.eyebrow),
+.values-list p {
+  color: rgba(21, 32, 26, 0.7);
+}
+
+.story-image {
+  min-height: 520px;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.story-image img {
+  height: 100%;
+  min-height: 520px;
+  display: block;
+  object-fit: cover;
+}
+
+.pillars-section {
+  background: var(--stone);
+}
+
+.about-pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.about-pillar-grid article {
+  min-height: 290px;
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--pearl);
+  box-shadow: var(--shadow-soft);
+}
+
+.about-pillar-grid img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 22px;
+}
+
+.about-pillar-grid h3 {
+  color: var(--pine);
+}
+
+.about-pillar-grid p {
+  color: rgba(21, 32, 26, 0.68);
+}
+
+.values-section {
+  background: var(--bone);
+}
+
+.values-panel {
+  display: grid;
+  grid-template-columns: 0.86fr 1fr;
+  gap: 40px;
+  padding: 42px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--pearl);
+}
+
+.values-list {
+  display: grid;
+  gap: 16px;
+}
+.values-list p {
+  margin:0;
+}
+
+.values-list div {
+  display: grid;
+  grid-template-columns: 54px 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.values-list span {
+  display: grid;
+  place-items: center;
+  height: 44px;
+  border-radius: 6px;
+  background: var(--pine);
+  color: var(--gold);
+  font-weight: 900;
+}
+
+@media (max-width: 960px) {
+  .story-grid,
+  .values-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .about-pillar-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .page-hero {
+    padding: 140px 18px 76px;
+  }
+
+  .page-hero h1 {
+    font-size: 3rem;
+  }
+
+  .page-section {
+    padding: 72px 18px;
+  }
+
+  .about-pillar-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .story-image {
+    min-height: 340px;
+  }
+
+  .values-panel {
+    padding: 24px;
+  }
+}

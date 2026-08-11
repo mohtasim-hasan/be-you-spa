@@ -1,0 +1,114 @@
+.site-menu a[aria-current="page"] {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--pearl);
+}
+
+.gallery-hero {
+  padding: 180px 24px 110px;
+  background:
+    linear-gradient(110deg, rgba(30, 43, 36, 0.94), rgba(30, 43, 36, 0.58)),
+    url("https://beyou-spa.com/wp-content/uploads/2024/03/Depositphotos_312178386_XL.webp") center/cover;
+  color: var(--pearl);
+  text-align: center;
+}
+
+.gallery-hero > div,
+.gallery-layout,
+.photo-note > div {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+.gallery-hero h1 {
+  margin-bottom: 18px;
+  font-size: 4.8rem;
+}
+
+.gallery-hero p:not(.eyebrow) {
+  max-width: 720px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.page-section {
+  padding: 92px 24px;
+}
+
+.gallery-layout {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 260px;
+  gap: 14px;
+}
+
+.gallery-layout figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--sage-soft);
+  box-shadow: var(--shadow-soft);
+}
+
+.gallery-layout img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery-feature {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.gallery-wide {
+  grid-column: span 2;
+}
+
+.photo-note {
+  background: var(--stone);
+}
+
+.photo-note > div {
+  padding: 34px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--pearl);
+}
+
+.photo-note h2 {
+  color: var(--pine);
+}
+
+.photo-note p:not(.eyebrow) {
+  color: rgba(21, 32, 26, 0.7);
+}
+
+@media (max-width: 960px) {
+  .gallery-layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .gallery-hero {
+    padding: 140px 18px 78px;
+  }
+
+  .gallery-hero h1 {
+    font-size: 3rem;
+  }
+
+  .page-section {
+    padding: 72px 18px;
+  }
+
+  .gallery-layout {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 280px;
+  }
+
+  .gallery-feature,
+  .gallery-wide {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+}

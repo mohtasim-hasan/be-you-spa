@@ -1,0 +1,187 @@
+.site-menu a[aria-current="page"] {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--pearl);
+}
+
+.treatments-hero {
+  padding: 180px 24px 106px;
+  background:
+    linear-gradient(110deg, rgba(30, 43, 36, 0.94), rgba(30, 43, 36, 0.66)),
+    url("https://beyou-spa.com/wp-content/uploads/2024/03/Depositphotos_209643752_XL.webp") center/cover;
+  color: var(--pearl);
+}
+
+.treatments-hero-inner,
+.category-header,
+.treatment-list-grid,
+.injectable-panel {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+.treatments-hero-inner {
+  max-width: 900px;
+  text-align: center;
+}
+
+.treatments-hero h1 {
+  margin-bottom: 22px;
+  font-size: 4.7rem;
+}
+
+.treatments-hero p:not(.eyebrow) {
+  max-width: 680px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 1.08rem;
+}
+
+.category-jump {
+  position: sticky;
+  top: 100px;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 18px 24px;
+  border-bottom: 1px solid var(--line);
+  background: rgba(247, 242, 234, 0.94);
+  backdrop-filter: blur(14px);
+}
+
+.category-jump a {
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--pearl);
+  font-weight: 900;
+}
+
+.page-section {
+  padding: 90px 24px;
+}
+
+.treatment-category:nth-of-type(odd) {
+  background: var(--stone);
+}
+
+.category-header {
+  margin-bottom: 34px;
+  text-align: center;
+}
+
+.category-header h2 {
+  max-width: 780px;
+  margin: 0 auto;
+  color: var(--pine);
+}
+
+.treatment-list-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.treatment-list-grid article {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--pearl);
+  box-shadow: var(--shadow-soft);
+}
+
+.treatment-list-grid img {
+  height: 230px;
+  object-fit: cover;
+}
+
+.treatment-list-grid article div {
+  padding: 20px;
+}
+
+.treatment-list-grid span,
+.injectable-panel span {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--gold);
+  font-size: 0.76rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.treatment-list-grid h3,
+.injectable-panel h3 {
+  color: var(--pine);
+}
+
+.treatment-list-grid p,
+.injectable-panel p {
+  color: rgba(21, 32, 26, 0.68);
+}
+
+.treatment-list-grid a:not(.button) {
+  font-weight: 900;
+  border-bottom: 2px solid var(--gold);
+}
+
+.compact-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.injectable-panel {
+  display: grid;
+  grid-template-columns: 0.9fr 1fr;
+  gap: 36px;
+  align-items: center;
+  padding: 28px;
+  border-radius: 8px;
+  background: var(--pearl);
+  box-shadow: var(--shadow-soft);
+}
+
+.injectable-panel img {
+  height: 420px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+@media (max-width: 1060px) {
+  .treatment-list-grid,
+  .compact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .treatments-hero {
+    padding: 140px 18px 78px;
+  }
+
+  .treatments-hero h1 {
+    font-size: 3rem;
+  }
+
+  .category-jump {
+    top: 82px;
+    overflow-x: auto;
+    justify-content: flex-start;
+  }
+
+  .page-section {
+    padding: 72px 18px;
+  }
+
+  .treatment-list-grid,
+  .compact-grid,
+  .injectable-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .injectable-panel img {
+    height: 280px;
+  }
+}

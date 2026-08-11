@@ -1,0 +1,162 @@
+.site-menu a[aria-current="page"] {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--pearl);
+}
+
+.contact-hero {
+  padding: 180px 24px 110px;
+  background:
+    linear-gradient(110deg, rgba(30, 43, 36, 0.95), rgba(30, 43, 36, 0.62)),
+    url("https://beyou-spa.com/wp-content/uploads/2024/03/bg_2-scaled-1.jpg") center/cover;
+  color: var(--pearl);
+  text-align: center;
+}
+
+.contact-hero > div,
+.contact-layout,
+.contact-locations {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+.contact-hero h1 {
+  margin-bottom: 18px;
+  font-size: 4.8rem;
+}
+
+.contact-hero p:not(.eyebrow) {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.page-section {
+  padding: 92px 24px;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 34px;
+}
+
+.contact-info,
+.contact-form,
+.contact-locations article {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--pearl);
+  box-shadow: var(--shadow-soft);
+}
+
+.contact-info,
+.contact-form {
+  padding: 30px;
+}
+
+.contact-info h2 {
+  color: var(--pine);
+}
+
+.contact-methods {
+  display: grid;
+  gap: 12px;
+  margin: 28px 0;
+}
+
+.contact-methods a {
+  display: grid;
+  gap: 3px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--pine);
+  font-weight: 900;
+}
+
+.contact-methods span {
+  color: var(--gold);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+}
+
+.hours-card {
+  padding: 18px;
+  border-radius: 8px;
+  background: var(--stone);
+}
+
+.contact-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.form-row {
+  display: grid;
+  gap: 8px;
+}
+
+.form-row.full,
+.contact-form button {
+  grid-column: 1 / -1;
+}
+
+label {
+  color: var(--pine);
+  font-weight: 900;
+}
+
+input,
+textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 13px 14px;
+  background: var(--bone);
+  color: var(--ink);
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.contact-locations {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  padding-top: 0;
+}
+
+.contact-locations article {
+  padding: 28px;
+}
+
+.contact-locations h2 {
+  color: var(--pine);
+}
+
+@media (max-width: 860px) {
+  .contact-layout,
+  .contact-locations {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .contact-hero {
+    padding: 140px 18px 78px;
+  }
+
+  .contact-hero h1 {
+    font-size: 3rem;
+  }
+
+  .page-section {
+    padding: 72px 18px;
+  }
+
+  .contact-form {
+    grid-template-columns: 1fr;
+    padding: 22px;
+  }
+}
