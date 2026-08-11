@@ -7,6 +7,7 @@
     { href: "concerns.html", label: "Concerns" },
     { href: "about.html", label: "About" },
     { href: "gallery.html", label: "Gallery" },
+    { href: "locations.html", label: "Locations" },
     { href: "contact.html", label: "Contact" }
   ];
   const activePageMap = {
